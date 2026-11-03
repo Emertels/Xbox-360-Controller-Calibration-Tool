@@ -285,6 +285,7 @@ Tech enthusiast, gamer, systems maintenance specialist, and software translator/
 - [Cursor AI — Brazilian Portuguese Translation](https://github.com/Emertels/Cursor-Traducao-PTBR) — Deep and comprehensive localization of Cursor AI for Brazilian Portuguese.
 - [Devin AI — Brazilian Portuguese Translation](https://github.com/Emertels/Devin-Traducao-PTBR) — Complete localization of Devin AI Desktop for Brazilian Portuguese.
 - [GPU Tweak III — Brazilian Portuguese Translation](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR) — Brazilian Portuguese localization and automated installer for ASUS GPU Tweak III.
+- [ICSee Desktop Viewer](https://github.com/Emertels/ICSee-Desktop-Viewer) — Modern and portable Windows desktop application to view and control ICSee and ONVIF cameras.
 - [Microsoft Photos Fix](https://github.com/Emertels/Microsoft-Photos-Fix) — Advanced PowerShell & C# fix restoring fast launch routes and wallpaper setting for Windows Photos app.
 - [PSBBN-Translator](https://github.com/Emertels/PSBBN-Translator) — Multilingual localization suite for the PSBBN Definitive Project (PlayStation 2) across 40 languages.
 - [Silent Hill: Homecoming — Brazilian Portuguese Translation](https://github.com/Emertels/Silent-Hill-Homecoming-Traducao-PTBR) — Complete translation and canonical revision for the PC version.
