@@ -263,11 +263,10 @@ Se o valor está travado em 32.767 mesmo movendo o stick em todas as direções,
 
 ---
 
-## 📄 Licença & Créditos
+## ✍️ Créditos
 
-Distribuído sob a licença **MIT**. Você é livre para usar, estudar, modificar e distribuir este projeto conforme desejar.
 
-Desenvolvido por **Emerson Teles** ([@Emertels](https://github.com/Emertels)) com auxílio do **Google Antigravity**.
+Desenvolvido por **Emerson Teles** ([@Emertels](https://github.com/Emertels)) com auxílio do **Antigravity**.
 
 ---
 
@@ -280,7 +279,7 @@ Entusiasta de tecnologia, informática, jogos, manutenção de sistemas e tradu�
 ### 🛠️ Projetos & Contribuições
 
 - [AI-Chat-Vault](https://github.com/Emertels/AI-Chat-Vault) — Backup portátil e recuperação de conversas locais de 20+ ferramentas e assistentes de IA.
-- [Antigravity — Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR) — Localização completa do Google Antigravity Desktop para Português do Brasil.
+- [Antigravity — Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR) — Localização completa do Antigravity para Português do Brasil.
 - [Codex Router — Tradução PT-BR](https://github.com/Emertels/CodexRouter-Traducao-PTBR) — Pacote de tradução e localização do Codex Router Control Center em PT-BR.
 - [Cursor AI — Tradução PT-BR](https://github.com/Emertels/Cursor-Traducao-PTBR) — Localização completa e profunda do Cursor AI para Português do Brasil.
 - [Devin AI — Tradução PT-BR](https://github.com/Emertels/Devin-Traducao-PTBR) — Tradução e localização completa do Devin Desktop para Português do Brasil.
