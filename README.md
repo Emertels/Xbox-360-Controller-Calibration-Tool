@@ -29,19 +29,21 @@ Projetada especialmente para resolver desvios de centro, drift e troca de compon
 
 ## 📋 Sumário
 
-1. [O Problema: Por que esta ferramenta existe?](#-o-problema-por-que-esta-ferramenta-existe)
-2. [Arquitetura & Como Funciona](#-arquitetura--como-funciona)
-3. [Principais Funcionalidades (v1.0.0)](#-principais-funcionalidades-v100)
-4. [Diagnóstico Técnico: Hall Effect vs. Potenciômetros no Xbox 360](#-diagnóstico-técnico-hall-effect-vs-potenciômetros-no-xbox-360)
-5. [Pré-requisitos & Instalação Rápida](#-pré-requisitos--instalação-rápida)
-6. [Guia Passo a Passo de Uso](#-guia-passo-a-passo-de-uso)
-7. [Dica de Ouro: Como Evitar Controle Duplo com HidHide](#-dica-de-ouro-como-evitar-controle-duplo-com-hidhide)
-8. [Estrutura do Projeto](#-estrutura-do-projeto)
-9. [Perguntas Frequentes (FAQ)](#-perguntas-frequentes-faq)
-10. [Referências e Links Úteis](#-referências-e-links-úteis)
-11. [Licença & Créditos](#-licença--créditos)
+1. [O Problema: Por que esta ferramenta existe?](#o-problema)
+2. [Arquitetura & Como Funciona](#arquitetura)
+3. [Principais Funcionalidades (v1.0.0)](#funcionalidades)
+4. [Diagnóstico Técnico: Hall Effect vs. Potenciômetros no Xbox 360](#diagnostico-tecnico)
+5. [Pré-requisitos & Instalação Rápida](#pre-requisitos)
+6. [Guia Passo a Passo de Uso](#guia-de-uso)
+7. [Dica de Ouro: Como Evitar Controle Duplo com HidHide](#hidhide)
+8. [Estrutura do Repositório](#estrutura-do-repositorio)
+9. [Perguntas Frequentes (FAQ)](#faq)
+10. [Referências e Links Úteis](#referencias)
+11. [Créditos](#creditos)
 
 ---
+
+<a id="o-problema"></a>
 
 ## 🧐 O Problema: Por que esta ferramenta existe?
 
@@ -56,6 +58,8 @@ O controle **Xbox 360** (especialmente o modelo sem fio com o receptor wireless 
 Esta ferramenta atua como uma ponte transparente de altíssima velocidade: lê os dados brutos com precisão máxima via `ctypes` direto da DLL nativa do Windows (`xinput1_4.dll`), aplica um pipeline matemático completo de filtragem e calibração, e emite um controle virtual perfeito (através do driver ViGEmBus) reconhecido instantaneamente por todos os jogos de PC (Steam, Epic, Game Pass, emuladores, etc.).
 
 ---
+
+<a id="arquitetura"></a>
 
 ## ⚙️ Arquitetura & Como Funciona
 
@@ -93,6 +97,8 @@ Esta ferramenta atua como uma ponte transparente de altíssima velocidade: lê o
 
 ---
 
+<a id="funcionalidades"></a>
+
 ## ✨ Principais Funcionalidades (v1.0.0)
 
 | Recurso | Descrição |
@@ -114,6 +120,8 @@ Esta ferramenta atua como uma ponte transparente de altíssima velocidade: lê o
 
 ---
 
+<a id="diagnostico-tecnico"></a>
+
 ## 🧲 Diagnóstico Técnico: Hall Effect vs. Potenciômetros no Xbox 360
 
 Se você substituiu os analógicos originais do seu controle Xbox 360, preste atenção neste guia técnico:
@@ -134,6 +142,8 @@ Se você substituiu os analógicos originais do seu controle Xbox 360, preste at
   3. **Solução mais prática e duradoura:** Dessoldar o módulo Hall Effect problemático e soldar um conjunto de **potenciômetros tradicionais novos de 10kΩ**. Nossa ferramenta cuidará da centralização e do drift via software!
 
 ---
+
+<a id="pre-requisitos"></a>
 
 ## 📦 Pré-requisitos & Instalação Rápida
 
@@ -171,6 +181,8 @@ Se você substituiu os analógicos originais do seu controle Xbox 360, preste at
 
 ---
 
+<a id="guia-de-uso"></a>
+
 ## 🕹️ Guia Passo a Passo de Uso
 
 ```
@@ -197,6 +209,8 @@ Se você substituiu os analógicos originais do seu controle Xbox 360, preste at
 
 ---
 
+<a id="hidhide"></a>
+
 ## 💡 Dica de Ouro: Como Evitar Controle Duplo com HidHide
 
 Alguns jogos no PC (como jogos de corrida, simuladores ou emuladores) detectam simultaneamente o controle físico do Xbox 360 (Player 1) e o controle virtual gerado pelo ViGEmBus (Player 2), causando comandos duplicados.
@@ -212,6 +226,8 @@ Para resolver isso de forma 100% limpa e profissional:
 4. **Resultado:** Todos os seus jogos verão exclusivamente o controle virtual calibrado, sem qualquer conflito de dois controles!
 
 ---
+
+<a id="estrutura-do-repositorio"></a>
 
 ## 📁 Estrutura do Repositório
 
@@ -237,6 +253,8 @@ Xbox-360-Controller-Calibration-Tool/
 
 ---
 
+<a id="faq"></a>
+
 ## ❓ Perguntas Frequentes (FAQ)
 
 #### A ferramenta precisa ficar aberta enquanto eu jogo?
@@ -249,9 +267,11 @@ Sim! Como o microcontrolador do Xbox 360 não permite salvar dados de calibraç�
 - **Extra Suave (Cúbica):** Modo sniper com extrema estabilidade no centro.
 
 #### Meu analógico esquerdo tem o Y travado em 32767. A ferramenta conserta isso?
-Se o valor está travado em 32.767 mesmo movendo o stick em todas as direções, o sensor não está emitindo variação de voltagem (comum em sensores Hall Effect desalinhados no 360). Veja a seção [Diagnóstico Técnico: Hall Effect vs. Potenciômetros](#-diagnóstico-técnico-hall-effect-vs-potenciômetros-no-xbox-360) para entender o motivo e a solução recomendada.
+Se o valor está travado em 32.767 mesmo movendo o stick em todas as direções, o sensor não está emitindo variação de voltagem (comum em sensores Hall Effect desalinhados no 360). Veja a seção [Diagnóstico Técnico: Hall Effect vs. Potenciômetros](#diagnostico-tecnico) para entender o motivo e a solução recomendada.
 
 ---
+
+<a id="referencias"></a>
 
 ## 🔗 Referências e Links Úteis
 
@@ -262,6 +282,8 @@ Se o valor está travado em 32.767 mesmo movendo o stick em todas as direções,
 - **Gamepad Tester Online:** https://hardwaretester.com/gamepad
 
 ---
+
+<a id="creditos"></a>
 
 ## ✍️ Créditos
 
